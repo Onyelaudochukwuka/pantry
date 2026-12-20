@@ -1,0 +1,19 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: pantry
+      POSTGRES_PASSWORD: pantry
+      POSTGRES_DB: pantry
+    ports:
+      # 5433 on the host, so a PostgreSQL already running on 5432 does not clash.
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - pantry-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "pantry"]
+      interval: 2s
+      retries: 30
+
+volumes:
+  pantry-db:
