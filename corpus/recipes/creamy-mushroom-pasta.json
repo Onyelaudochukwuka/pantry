@@ -1,0 +1,24 @@
+{
+  "title": "Creamy mushroom pasta",
+  "origin": "corpus/recipes/creamy-mushroom-pasta.json",
+  "license": "original",
+  "servings": 2,
+  "duration_minutes": 25,
+  "cuisine": "Italian-inspired",
+  "description": "Ribbons of pasta in a garlicky mushroom cream sauce.",
+  "ingredients": [
+    {"name": "pasta", "quantity": 200, "unit": "g", "optional": false},
+    {"name": "chestnut mushroom", "quantity": 300, "unit": "g", "optional": false},
+    {"name": "garlic", "quantity": 2, "unit": "clove", "optional": false},
+    {"name": "double cream", "quantity": 150, "unit": "ml", "optional": false},
+    {"name": "parmesan", "quantity": 40, "unit": "g", "optional": false},
+    {"name": "butter", "quantity": 2, "unit": "tbsp", "optional": false},
+    {"name": "salt", "quantity": 0.5, "unit": "tsp", "optional": true}
+  ],
+  "steps": [
+    "Boil the pasta in salted water until just tender and keep a cup of the water.",
+    "Fry the sliced mushroom in the butter on high for 8 minutes until browned.",
+    "Add the chopped garlic for 1 minute, then the double cream and salt, and simmer for 3 minutes.",
+    "Toss in the pasta and grated parmesan, loosening with the pasta water."
+  ]
+}

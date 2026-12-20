@@ -1,0 +1,25 @@
+{
+  "title": "Beans and plantain pottage",
+  "origin": "corpus/recipes/beans-and-plantain-pottage.json",
+  "license": "original",
+  "servings": 4,
+  "duration_minutes": 70,
+  "cuisine": "Nigerian",
+  "description": "Soft black-eyed beans and ripe plantain in a palm oil and pepper sauce.",
+  "ingredients": [
+    {"name": "black-eyed bean", "quantity": 300, "unit": "g", "optional": false},
+    {"name": "ripe plantain", "quantity": 2, "unit": null, "optional": false},
+    {"name": "onion", "quantity": 1, "unit": null, "optional": false},
+    {"name": "scotch bonnet", "quantity": 1, "unit": null, "optional": false},
+    {"name": "palm oil", "quantity": 3, "unit": "tbsp", "optional": false},
+    {"name": "ground crayfish", "quantity": 1, "unit": "tbsp", "optional": false},
+    {"name": "salt", "quantity": 0.5, "unit": "tsp", "optional": true},
+    {"name": "water", "quantity": 1, "unit": "l", "optional": true}
+  ],
+  "steps": [
+    "Rinse the black-eyed bean and boil it in the water for 45 minutes until soft.",
+    "Add the chopped onion, scotch bonnet, palm oil, ground crayfish and salt, and simmer for 10 minutes.",
+    "Stir in the plantain in chunks and cook for 10 to 12 minutes until soft.",
+    "Mash a few spoonfuls against the pot to thicken, then serve."
+  ]
+}

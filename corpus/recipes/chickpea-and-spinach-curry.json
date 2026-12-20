@@ -1,0 +1,26 @@
+{
+  "title": "Chickpea and spinach curry",
+  "origin": "corpus/recipes/chickpea-and-spinach-curry.json",
+  "license": "original",
+  "servings": 4,
+  "duration_minutes": 35,
+  "cuisine": "Indian-inspired",
+  "description": "Chickpeas in a tomato and coconut sauce with spinach folded through at the end.",
+  "ingredients": [
+    {"name": "chickpea", "quantity": 480, "unit": "g", "optional": false},
+    {"name": "spinach", "quantity": 200, "unit": "g", "optional": false},
+    {"name": "coconut milk", "quantity": 400, "unit": "ml", "optional": false},
+    {"name": "tomato", "quantity": 3, "unit": null, "optional": false},
+    {"name": "onion", "quantity": 1, "unit": null, "optional": false},
+    {"name": "curry powder", "quantity": 1, "unit": "tbsp", "optional": false},
+    {"name": "fresh ginger", "quantity": 1, "unit": "tbsp", "optional": false},
+    {"name": "cooking oil", "quantity": 2, "unit": "tbsp", "optional": true},
+    {"name": "salt", "quantity": 0.5, "unit": "tsp", "optional": true}
+  ],
+  "steps": [
+    "Soften the chopped onion in the cooking oil for 6 minutes.",
+    "Add the grated fresh ginger and curry powder for 1 minute, then the chopped tomato, and cook for 6 minutes.",
+    "Stir in the cooked chickpea, coconut milk and salt and simmer for 12 minutes.",
+    "Fold in the spinach until wilted."
+  ]
+}

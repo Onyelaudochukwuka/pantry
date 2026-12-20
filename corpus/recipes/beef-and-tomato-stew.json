@@ -1,0 +1,28 @@
+{
+  "title": "Beef and tomato stew",
+  "origin": "corpus/recipes/beef-and-tomato-stew.json",
+  "license": "original",
+  "servings": 4,
+  "duration_minutes": 75,
+  "cuisine": "Nigerian",
+  "description": "The red stew that sits beside rice all week, with beef fried before it simmers.",
+  "ingredients": [
+    {"name": "beef", "quantity": 700, "unit": "g", "optional": false},
+    {"name": "tomato", "quantity": 6, "unit": null, "optional": false},
+    {"name": "red bell pepper", "quantity": 3, "unit": null, "optional": false},
+    {"name": "scotch bonnet", "quantity": 1, "unit": null, "optional": false},
+    {"name": "onion", "quantity": 2, "unit": null, "optional": false},
+    {"name": "curry powder", "quantity": 1, "unit": "tsp", "optional": false},
+    {"name": "thyme", "quantity": 1, "unit": "tsp", "optional": false},
+    {"name": "cooking oil", "quantity": 5, "unit": "tbsp", "optional": true},
+    {"name": "salt", "quantity": 1, "unit": "tsp", "optional": true},
+    {"name": "water", "quantity": 600, "unit": "ml", "optional": true}
+  ],
+  "steps": [
+    "Simmer the beef in the water with the salt and one sliced onion for 35 minutes, then drain and keep the liquid.",
+    "Blend the tomato, bell pepper, scotch bonnet and second onion.",
+    "Brown the beef in the cooking oil and lift it out.",
+    "Fry the blended mix in the same oil with the curry powder and thyme for 20 minutes until the oil rises.",
+    "Return the beef with a cup of its liquid and simmer for 10 minutes."
+  ]
+}

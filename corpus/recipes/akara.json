@@ -1,0 +1,23 @@
+{
+  "title": "Akara",
+  "origin": "corpus/recipes/akara.json",
+  "license": "original",
+  "servings": 4,
+  "duration_minutes": 40,
+  "cuisine": "Nigerian",
+  "description": "Crisp bean fritters with a fluffy middle, good with pap or bread.",
+  "ingredients": [
+    {"name": "black-eyed bean", "quantity": 250, "unit": "g", "optional": false},
+    {"name": "onion", "quantity": 1, "unit": null, "optional": false},
+    {"name": "scotch bonnet", "quantity": 1, "unit": null, "optional": false},
+    {"name": "salt", "quantity": 0.5, "unit": "tsp", "optional": true},
+    {"name": "cooking oil", "quantity": 500, "unit": "ml", "optional": false}
+  ],
+  "steps": [
+    "Soak the black-eyed bean for 20 minutes, then rub off and rinse away the skins.",
+    "Blend the black-eyed bean with half the onion and the scotch bonnet, using as little water as you can.",
+    "Whisk the batter for 3 minutes until airy, then fold in the remaining chopped onion and the salt.",
+    "Heat the cooking oil to 175C and fry spoonfuls for 3 minutes a side until brown.",
+    "Drain on paper and serve hot."
+  ]
+}

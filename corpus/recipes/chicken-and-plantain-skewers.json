@@ -1,0 +1,24 @@
+{
+  "title": "Chicken and plantain skewers",
+  "origin": "corpus/recipes/chicken-and-plantain-skewers.json",
+  "license": "original",
+  "servings": 3,
+  "duration_minutes": 35,
+  "cuisine": "West African",
+  "description": "Chunks of chicken, sweet plantain and pepper threaded on sticks and grilled until the edges catch.",
+  "ingredients": [
+    {"name": "chicken breast", "quantity": 450, "unit": "g", "optional": false},
+    {"name": "ripe plantain", "quantity": 2, "unit": null, "optional": false},
+    {"name": "red bell pepper", "quantity": 1, "unit": null, "optional": false},
+    {"name": "spring onion", "quantity": 4, "unit": null, "optional": false},
+    {"name": "ground ginger", "quantity": 1, "unit": "tsp", "optional": false},
+    {"name": "cooking oil", "quantity": 1, "unit": "tbsp", "optional": true},
+    {"name": "salt", "quantity": 0.5, "unit": "tsp", "optional": true}
+  ],
+  "steps": [
+    "Cut the chicken, plantain and bell pepper into 3 cm pieces, and the spring onion into short lengths.",
+    "Toss everything with the ground ginger, cooking oil and salt.",
+    "Thread the chicken, plantain, bell pepper and spring onion onto skewers.",
+    "Grill on medium-high for 12 to 14 minutes, turning every few minutes, until the chicken is cooked through."
+  ]
+}

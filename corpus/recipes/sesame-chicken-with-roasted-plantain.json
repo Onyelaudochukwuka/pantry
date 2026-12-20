@@ -1,0 +1,25 @@
+{
+  "title": "Sesame chicken with roasted plantain",
+  "origin": "corpus/recipes/sesame-chicken-with-roasted-plantain.json",
+  "license": "original",
+  "servings": 2,
+  "duration_minutes": 40,
+  "cuisine": "Fusion",
+  "description": "Juicy chicken in a toasted sesame crust with sweet roasted plantain and fresh spring onion. Savoury, filling and built around the chicken.",
+  "ingredients": [
+    {"name": "chicken thigh", "quantity": 400, "unit": "g", "optional": false},
+    {"name": "ripe plantain", "quantity": 2, "unit": null, "optional": false},
+    {"name": "sesame seed", "quantity": 3, "unit": "tbsp", "optional": false},
+    {"name": "spring onion", "quantity": 3, "unit": null, "optional": false},
+    {"name": "cooking oil", "quantity": 1, "unit": "tbsp", "optional": true},
+    {"name": "salt", "quantity": 0.5, "unit": "tsp", "optional": true},
+    {"name": "black pepper", "quantity": 0.25, "unit": "tsp", "optional": true}
+  ],
+  "steps": [
+    "Heat the oven to 200C and line a baking tray.",
+    "Peel the plantain, slice it 2 cm thick, toss with half the cooking oil and spread on one side of the tray.",
+    "Season the chicken with the salt and black pepper, rub with the remaining cooking oil and press the sesame seed onto both sides.",
+    "Place the chicken beside the plantain and roast for 25 to 30 minutes, turning the plantain once, until the chicken is cooked through with no pink left.",
+    "Rest the chicken for 5 minutes, then slice it and scatter with the chopped spring onion."
+  ]
+}

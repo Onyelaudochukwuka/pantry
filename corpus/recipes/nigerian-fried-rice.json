@@ -1,0 +1,28 @@
+{
+  "title": "Nigerian fried rice",
+  "origin": "corpus/recipes/nigerian-fried-rice.json",
+  "license": "original",
+  "servings": 4,
+  "duration_minutes": 50,
+  "cuisine": "Nigerian",
+  "description": "Bright, curry-scented rice with liver, sweetcorn and crunchy vegetables.",
+  "ingredients": [
+    {"name": "long-grain rice", "quantity": 400, "unit": "g", "optional": false},
+    {"name": "chicken liver", "quantity": 150, "unit": "g", "optional": false},
+    {"name": "carrot", "quantity": 2, "unit": null, "optional": false},
+    {"name": "green bean", "quantity": 100, "unit": "g", "optional": false},
+    {"name": "sweetcorn", "quantity": 100, "unit": "g", "optional": false},
+    {"name": "onion", "quantity": 1, "unit": null, "optional": false},
+    {"name": "curry powder", "quantity": 2, "unit": "tsp", "optional": false},
+    {"name": "stock", "quantity": 700, "unit": "ml", "optional": false},
+    {"name": "cooking oil", "quantity": 3, "unit": "tbsp", "optional": true},
+    {"name": "salt", "quantity": 0.5, "unit": "tsp", "optional": true}
+  ],
+  "steps": [
+    "Boil the long-grain rice in the stock with half the curry powder until just tender, then spread it out to cool.",
+    "Fry the diced chicken liver in a little of the cooking oil for 5 minutes until cooked through, and set aside.",
+    "Fry the chopped onion, carrot and green bean in the remaining cooking oil for 4 minutes.",
+    "Add the maize, the remaining curry powder and the salt, then the rice, and fry on high for 5 minutes.",
+    "Fold in the chicken liver and serve."
+  ]
+}

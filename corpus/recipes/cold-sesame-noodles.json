@@ -1,0 +1,26 @@
+{
+  "title": "Cold sesame noodles",
+  "origin": "corpus/recipes/cold-sesame-noodles.json",
+  "license": "original",
+  "servings": 2,
+  "duration_minutes": 20,
+  "cuisine": "Chinese-inspired",
+  "description": "Chewy noodles in a nutty sesame and soy dressing, eaten cool.",
+  "ingredients": [
+    {"name": "egg noodle", "quantity": 200, "unit": "g", "optional": false},
+    {"name": "sesame seed", "quantity": 3, "unit": "tbsp", "optional": false},
+    {"name": "soy sauce", "quantity": 2, "unit": "tbsp", "optional": false},
+    {"name": "sesame oil", "quantity": 1, "unit": "tbsp", "optional": false},
+    {"name": "rice vinegar", "quantity": 1, "unit": "tbsp", "optional": false},
+    {"name": "spring onion", "quantity": 3, "unit": null, "optional": false},
+    {"name": "cucumber", "quantity": 1, "unit": null, "optional": false},
+    {"name": "garlic", "quantity": 1, "unit": "clove", "optional": false}
+  ],
+  "steps": [
+    "Boil the egg noodle until tender, rinse under cold water and drain well.",
+    "Toast the sesame seed in a dry pan until golden, then grind most of it.",
+    "Mix the ground sesame seed with the soy sauce, sesame oil, rice vinegar and grated garlic.",
+    "Toss the egg noodle in the dressing with the cucumber in matchsticks.",
+    "Top with the sliced spring onion and the remaining sesame seed."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Gizdodo",
+  "origin": "corpus/recipes/gizdodo.json",
+  "license": "original",
+  "servings": 4,
+  "duration_minutes": 50,
+  "cuisine": "Nigerian",
+  "description": "Peppered gizzard tossed with fried sweet plantain, a favourite party dish.",
+  "ingredients": [
+    {"name": "chicken gizzard", "quantity": 500, "unit": "g", "optional": false},
+    {"name": "ripe plantain", "quantity": 3, "unit": null, "optional": false},
+    {"name": "red bell pepper", "quantity": 2, "unit": null, "optional": false},
+    {"name": "scotch bonnet", "quantity": 1, "unit": null, "optional": false},
+    {"name": "onion", "quantity": 1, "unit": null, "optional": false},
+    {"name": "curry powder", "quantity": 1, "unit": "tsp", "optional": false},
+    {"name": "cooking oil", "quantity": 3, "unit": "tbsp", "optional": true},
+    {"name": "salt", "quantity": 0.5, "unit": "tsp", "optional": true},
+    {"name": "water", "quantity": 600, "unit": "ml", "optional": true}
+  ],
+  "steps": [
+    "Simmer the chicken gizzard in the water with the salt for 30 minutes until tender, then drain.",
+    "Dice the plantain and fry it in the cooking oil until golden, then lift it out.",
+    "Brown the chicken gizzard in the same pan.",
+    "Blend the bell pepper and scotch bonnet, add to the pan with the chopped onion and curry powder, and fry for 10 minutes.",
+    "Toss the plantain back through and serve."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Okra soup with prawns",
+  "origin": "corpus/recipes/okra-soup-with-prawns.json",
+  "license": "original",
+  "servings": 4,
+  "duration_minutes": 35,
+  "cuisine": "Nigerian",
+  "description": "A quick, silky okra soup with prawns and greens.",
+  "ingredients": [
+    {"name": "okra", "quantity": 400, "unit": "g", "optional": false},
+    {"name": "prawn", "quantity": 300, "unit": "g", "optional": false},
+    {"name": "onion", "quantity": 1, "unit": null, "optional": false},
+    {"name": "scotch bonnet", "quantity": 1, "unit": null, "optional": false},
+    {"name": "spinach", "quantity": 150, "unit": "g", "optional": false},
+    {"name": "palm oil", "quantity": 3, "unit": "tbsp", "optional": false},
+    {"name": "ground crayfish", "quantity": 1, "unit": "tbsp", "optional": false},
+    {"name": "salt", "quantity": 0.5, "unit": "tsp", "optional": true},
+    {"name": "water", "quantity": 500, "unit": "ml", "optional": true}
+  ],
+  "steps": [
+    "Chop the okra finely.",
+    "Soften the chopped onion and scotch bonnet in the palm oil for 4 minutes.",
+    "Pour in the water with the ground crayfish and salt and bring to a simmer.",
+    "Add the okra and cook for 6 minutes, then add the prawn and spinach.",
+    "Simmer for 4 minutes until the prawn is pink and firm."
+  ]
+}

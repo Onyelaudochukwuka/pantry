@@ -1,0 +1,27 @@
+{
+  "title": "Egusi soup",
+  "origin": "corpus/recipes/egusi-soup.json",
+  "license": "original",
+  "servings": 4,
+  "duration_minutes": 60,
+  "cuisine": "Nigerian",
+  "description": "A rich, nutty soup of ground melon seed, greens and beef, made for swallowing with fufu or pounded yam.",
+  "ingredients": [
+    {"name": "stewing beef", "quantity": 500, "unit": "g", "optional": false},
+    {"name": "ground egusi", "quantity": 200, "unit": "g", "optional": false},
+    {"name": "spinach", "quantity": 200, "unit": "g", "optional": false},
+    {"name": "onion", "quantity": 1, "unit": null, "optional": false},
+    {"name": "scotch bonnet", "quantity": 2, "unit": null, "optional": false},
+    {"name": "ground crayfish", "quantity": 2, "unit": "tbsp", "optional": false},
+    {"name": "palm oil", "quantity": 4, "unit": "tbsp", "optional": false},
+    {"name": "salt", "quantity": 1, "unit": "tsp", "optional": true},
+    {"name": "water", "quantity": 800, "unit": "ml", "optional": true}
+  ],
+  "steps": [
+    "Simmer the beef in the water with the salt for 35 minutes until nearly tender, and keep the liquid.",
+    "Blend the onion with the scotch bonnet.",
+    "Heat the palm oil and fry the onion mix for 5 minutes, then stir in the egusi and fry until it forms small curds.",
+    "Add the beef with its liquid and the ground crayfish, and simmer for 15 minutes.",
+    "Stir in the chopped spinach and cook for 3 minutes."
+  ]
+}

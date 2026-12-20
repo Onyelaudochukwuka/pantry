@@ -1,0 +1,24 @@
+{
+  "title": "Tuna and white bean salad",
+  "origin": "corpus/recipes/tuna-and-white-bean-salad.json",
+  "license": "original",
+  "servings": 2,
+  "duration_minutes": 10,
+  "cuisine": "Mediterranean",
+  "description": "A no-cook bowl of tuna, beans, tomato and lemon.",
+  "ingredients": [
+    {"name": "canned tuna", "quantity": 200, "unit": "g", "optional": false},
+    {"name": "white bean", "quantity": 400, "unit": "g", "optional": false},
+    {"name": "tomato", "quantity": 2, "unit": null, "optional": false},
+    {"name": "red onion", "quantity": 1, "unit": null, "optional": false},
+    {"name": "lemon", "quantity": 1, "unit": null, "optional": false},
+    {"name": "olive oil", "quantity": 2, "unit": "tbsp", "optional": false},
+    {"name": "salt", "quantity": 0.25, "unit": "tsp", "optional": true}
+  ],
+  "steps": [
+    "Drain the canned tuna and the cooked white bean.",
+    "Chop the tomato and slice the red onion thinly.",
+    "Whisk the juice of the lemon with the olive oil and salt.",
+    "Toss everything together and serve."
+  ]
+}

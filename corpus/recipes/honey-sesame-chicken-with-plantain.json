@@ -1,0 +1,25 @@
+{
+  "title": "Honey sesame chicken with plantain",
+  "origin": "corpus/recipes/honey-sesame-chicken-with-plantain.json",
+  "license": "original",
+  "servings": 2,
+  "duration_minutes": 40,
+  "cuisine": "Fusion",
+  "description": "Sticky honey-glazed chicken with sesame, served with golden plantain. Sweet, savoury and glossy.",
+  "ingredients": [
+    {"name": "chicken breast", "quantity": 400, "unit": "g", "optional": false},
+    {"name": "ripe plantain", "quantity": 2, "unit": null, "optional": false},
+    {"name": "sesame seed", "quantity": 2, "unit": "tbsp", "optional": false},
+    {"name": "spring onion", "quantity": 3, "unit": null, "optional": false},
+    {"name": "honey", "quantity": 2, "unit": "tbsp", "optional": false},
+    {"name": "cooking oil", "quantity": 1, "unit": "tbsp", "optional": true},
+    {"name": "salt", "quantity": 0.5, "unit": "tsp", "optional": true}
+  ],
+  "steps": [
+    "Slice the chicken into strips and season with the salt.",
+    "Peel and slice the plantain, then fry it in half the cooking oil for 2 to 3 minutes a side until golden. Set aside.",
+    "Add the remaining cooking oil and the chicken to the pan and cook for 8 to 10 minutes until cooked through.",
+    "Lower the heat, stir in the honey and sesame seed, and toss for 1 minute until the chicken is coated and sticky.",
+    "Serve the chicken over the plantain and top with the sliced spring onion."
+  ]
+}

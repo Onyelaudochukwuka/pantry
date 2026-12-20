@@ -1,0 +1,25 @@
+{
+  "title": "Tofu and broccoli stir-fry",
+  "origin": "corpus/recipes/tofu-and-broccoli-stir-fry.json",
+  "license": "original",
+  "servings": 2,
+  "duration_minutes": 25,
+  "cuisine": "Chinese-inspired",
+  "description": "Crisp tofu and green broccoli in a gingery soy sauce.",
+  "ingredients": [
+    {"name": "firm tofu", "quantity": 300, "unit": "g", "optional": false},
+    {"name": "broccoli", "quantity": 300, "unit": "g", "optional": false},
+    {"name": "soy sauce", "quantity": 2, "unit": "tbsp", "optional": false},
+    {"name": "fresh ginger", "quantity": 1, "unit": "tbsp", "optional": false},
+    {"name": "garlic", "quantity": 2, "unit": "clove", "optional": false},
+    {"name": "sesame seed", "quantity": 1, "unit": "tbsp", "optional": false},
+    {"name": "cooking oil", "quantity": 2, "unit": "tbsp", "optional": true}
+  ],
+  "steps": [
+    "Press the firm tofu dry and cut it into cubes.",
+    "Fry the firm tofu in the cooking oil for 8 minutes, turning, until crisp, then set aside.",
+    "Stir-fry the broccoli for 4 minutes with a splash of water.",
+    "Add the grated fresh ginger and chopped garlic for 1 minute.",
+    "Return the firm tofu with the soy sauce, toss, and finish with the sesame seed."
+  ]
+}

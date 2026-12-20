@@ -1,0 +1,24 @@
+{
+  "title": "Honey oat pancakes",
+  "origin": "corpus/recipes/honey-oat-pancakes.json",
+  "license": "original",
+  "servings": 2,
+  "duration_minutes": 20,
+  "cuisine": "Everyday",
+  "description": "Small, tender pancakes sweetened with honey.",
+  "ingredients": [
+    {"name": "rolled oat", "quantity": 120, "unit": "g", "optional": false},
+    {"name": "egg", "quantity": 2, "unit": null, "optional": false},
+    {"name": "milk", "quantity": 150, "unit": "ml", "optional": false},
+    {"name": "honey", "quantity": 2, "unit": "tbsp", "optional": false},
+    {"name": "baking powder", "quantity": 1, "unit": "tsp", "optional": false},
+    {"name": "butter", "quantity": 1, "unit": "tbsp", "optional": false},
+    {"name": "salt", "quantity": 1, "unit": "pinch", "optional": true}
+  ],
+  "steps": [
+    "Blend the rolled oat to a flour.",
+    "Whisk in the egg, milk, honey, baking powder and salt, and rest for 5 minutes.",
+    "Melt a little of the butter in a pan and cook spoonfuls of batter for 2 minutes a side.",
+    "Repeat with the remaining butter and batter, then serve warm."
+  ]
+}

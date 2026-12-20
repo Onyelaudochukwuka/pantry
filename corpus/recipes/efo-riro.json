@@ -1,0 +1,27 @@
+{
+  "title": "Efo riro",
+  "origin": "corpus/recipes/efo-riro.json",
+  "license": "original",
+  "servings": 4,
+  "duration_minutes": 45,
+  "cuisine": "Nigerian",
+  "description": "Yoruba spinach stew with a bold pepper base and smoked fish.",
+  "ingredients": [
+    {"name": "spinach", "quantity": 600, "unit": "g", "optional": false},
+    {"name": "red bell pepper", "quantity": 3, "unit": null, "optional": false},
+    {"name": "scotch bonnet", "quantity": 1, "unit": null, "optional": false},
+    {"name": "onion", "quantity": 1, "unit": null, "optional": false},
+    {"name": "smoked fish", "quantity": 200, "unit": "g", "optional": false},
+    {"name": "ground crayfish", "quantity": 2, "unit": "tbsp", "optional": false},
+    {"name": "palm oil", "quantity": 4, "unit": "tbsp", "optional": false},
+    {"name": "locust bean", "quantity": 1, "unit": "tbsp", "optional": true},
+    {"name": "salt", "quantity": 0.5, "unit": "tsp", "optional": true}
+  ],
+  "steps": [
+    "Blanch the spinach for 1 minute, squeeze it dry and chop it.",
+    "Blend the bell pepper and scotch bonnet coarsely.",
+    "Soften the sliced onion in the palm oil, add the locust bean if using, then the pepper mix, and fry for 12 minutes.",
+    "Flake in the smoked fish with the ground crayfish and salt and simmer for 5 minutes.",
+    "Fold in the spinach and cook for 4 minutes."
+  ]
+}

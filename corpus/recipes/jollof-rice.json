@@ -1,0 +1,30 @@
+{
+  "title": "Jollof rice",
+  "origin": "corpus/recipes/jollof-rice.json",
+  "license": "original",
+  "servings": 4,
+  "duration_minutes": 60,
+  "cuisine": "Nigerian",
+  "description": "Long-grain rice cooked in a deep red pepper and tomato base until smoky at the bottom.",
+  "ingredients": [
+    {"name": "long-grain rice", "quantity": 400, "unit": "g", "optional": false},
+    {"name": "tomato", "quantity": 4, "unit": null, "optional": false},
+    {"name": "red bell pepper", "quantity": 2, "unit": null, "optional": false},
+    {"name": "scotch bonnet", "quantity": 1, "unit": null, "optional": false},
+    {"name": "onion", "quantity": 2, "unit": null, "optional": false},
+    {"name": "tomato paste", "quantity": 3, "unit": "tbsp", "optional": false},
+    {"name": "stock", "quantity": 600, "unit": "ml", "optional": false},
+    {"name": "curry powder", "quantity": 1, "unit": "tsp", "optional": false},
+    {"name": "thyme", "quantity": 1, "unit": "tsp", "optional": false},
+    {"name": "bay leaf", "quantity": 2, "unit": null, "optional": true},
+    {"name": "cooking oil", "quantity": 4, "unit": "tbsp", "optional": true},
+    {"name": "salt", "quantity": 1, "unit": "tsp", "optional": true}
+  ],
+  "steps": [
+    "Blend the tomato, bell pepper, scotch bonnet and one onion until smooth.",
+    "Slice the second onion and fry it in the cooking oil until golden, then fry the tomato paste for 4 minutes.",
+    "Pour in the blended mix, curry powder, thyme, bay leaf and salt, and cook for 15 minutes until thick.",
+    "Rinse the long-grain rice, stir it in with the stock, cover tightly and cook on low for 30 minutes.",
+    "Leave the rice covered for 5 minutes, then fluff and serve."
+  ]
+}

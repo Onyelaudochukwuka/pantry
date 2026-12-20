@@ -1,0 +1,24 @@
+{
+  "title": "Chicken rice porridge",
+  "origin": "corpus/recipes/chicken-rice-porridge.json",
+  "license": "original",
+  "servings": 3,
+  "duration_minutes": 50,
+  "cuisine": "Chinese-inspired",
+  "description": "Gentle, savoury rice porridge with shredded chicken, ginger and spring onion.",
+  "ingredients": [
+    {"name": "chicken thigh", "quantity": 300, "unit": "g", "optional": false},
+    {"name": "long-grain rice", "quantity": 150, "unit": "g", "optional": false},
+    {"name": "fresh ginger", "quantity": 1, "unit": "tbsp", "optional": false},
+    {"name": "spring onion", "quantity": 3, "unit": null, "optional": false},
+    {"name": "chicken stock", "quantity": 1.5, "unit": "l", "optional": false},
+    {"name": "sesame seed", "quantity": 1, "unit": "tbsp", "optional": true},
+    {"name": "salt", "quantity": 0.5, "unit": "tsp", "optional": true}
+  ],
+  "steps": [
+    "Rinse the long-grain rice and put it in a pot with the chicken stock and sliced fresh ginger.",
+    "Add the chicken, bring to a boil, then simmer for 20 minutes until the chicken is cooked through.",
+    "Lift out the chicken and shred it while the rice simmers for 20 more minutes, stirring often.",
+    "Return the chicken, season with the salt, and top with the sliced spring onion and sesame seed."
+  ]
+}

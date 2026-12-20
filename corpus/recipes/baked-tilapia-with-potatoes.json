@@ -1,0 +1,24 @@
+{
+  "title": "Baked tilapia with potatoes",
+  "origin": "corpus/recipes/baked-tilapia-with-potatoes.json",
+  "license": "original",
+  "servings": 2,
+  "duration_minutes": 50,
+  "cuisine": "Everyday",
+  "description": "Whole-tray fish with crisp-edged potatoes, lemon and garlic.",
+  "ingredients": [
+    {"name": "tilapia", "quantity": 2, "unit": null, "optional": false},
+    {"name": "potato", "quantity": 500, "unit": "g", "optional": false},
+    {"name": "lemon", "quantity": 1, "unit": null, "optional": false},
+    {"name": "garlic", "quantity": 3, "unit": "clove", "optional": false},
+    {"name": "cooking oil", "quantity": 2, "unit": "tbsp", "optional": true},
+    {"name": "salt", "quantity": 0.5, "unit": "tsp", "optional": true}
+  ],
+  "steps": [
+    "Heat the oven to 210C.",
+    "Slice the potato thinly, toss with half the cooking oil and the salt, and roast for 20 minutes.",
+    "Rub the tilapia with the crushed garlic, the remaining cooking oil and the juice of half the lemon.",
+    "Lay the tilapia on the potato and bake for 18 to 20 minutes until the fish flakes.",
+    "Serve with the remaining lemon in wedges."
+  ]
+}

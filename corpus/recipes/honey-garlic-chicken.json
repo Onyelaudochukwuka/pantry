@@ -1,0 +1,22 @@
+{
+  "title": "Honey garlic chicken",
+  "origin": "corpus/recipes/honey-garlic-chicken.json",
+  "license": "original",
+  "servings": 3,
+  "duration_minutes": 30,
+  "cuisine": "Chinese-inspired",
+  "description": "Pan-fried chicken in a quick honey, garlic and soy glaze.",
+  "ingredients": [
+    {"name": "chicken thigh", "quantity": 500, "unit": "g", "optional": false},
+    {"name": "honey", "quantity": 3, "unit": "tbsp", "optional": false},
+    {"name": "garlic", "quantity": 4, "unit": "clove", "optional": false},
+    {"name": "soy sauce", "quantity": 2, "unit": "tbsp", "optional": false},
+    {"name": "cooking oil", "quantity": 1, "unit": "tbsp", "optional": true}
+  ],
+  "steps": [
+    "Heat the cooking oil in a wide pan and brown the chicken for 6 minutes a side.",
+    "Add the chopped garlic and cook for 30 seconds until fragrant.",
+    "Stir in the honey and soy sauce and simmer for 4 to 5 minutes, spooning the glaze over the chicken until it is cooked through.",
+    "Rest for 3 minutes before serving."
+  ]
+}

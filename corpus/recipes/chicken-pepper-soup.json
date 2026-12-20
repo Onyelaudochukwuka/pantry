@@ -1,0 +1,25 @@
+{
+  "title": "Chicken pepper soup",
+  "origin": "corpus/recipes/chicken-pepper-soup.json",
+  "license": "original",
+  "servings": 4,
+  "duration_minutes": 50,
+  "cuisine": "Nigerian",
+  "description": "A light, fiery broth with tender chicken, scented with ginger and herbs.",
+  "ingredients": [
+    {"name": "chicken drumstick", "quantity": 800, "unit": "g", "optional": false},
+    {"name": "scotch bonnet", "quantity": 2, "unit": null, "optional": false},
+    {"name": "onion", "quantity": 1, "unit": null, "optional": false},
+    {"name": "fresh ginger", "quantity": 1, "unit": "tbsp", "optional": false},
+    {"name": "pepper soup spice", "quantity": 1, "unit": "tbsp", "optional": false},
+    {"name": "scent leaf", "quantity": 1, "unit": "tbsp", "optional": true},
+    {"name": "salt", "quantity": 1, "unit": "tsp", "optional": true},
+    {"name": "water", "quantity": 1.2, "unit": "l", "optional": true}
+  ],
+  "steps": [
+    "Put the chicken, chopped onion, grated fresh ginger, salt and water in a pot and bring to a boil.",
+    "Skim the surface, then simmer for 25 minutes.",
+    "Add the chopped scotch bonnet and pepper soup spice and simmer for 12 minutes until the chicken is cooked through.",
+    "Stir in the scent leaf if using, and serve hot."
+  ]
+}

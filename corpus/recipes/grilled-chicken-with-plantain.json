@@ -1,0 +1,25 @@
+{
+  "title": "Grilled chicken with plantain",
+  "origin": "corpus/recipes/grilled-chicken-with-plantain.json",
+  "license": "original",
+  "servings": 2,
+  "duration_minutes": 45,
+  "cuisine": "Nigerian",
+  "description": "Smoky grilled chicken in a pepper and onion marinade, with plantain charred on the same grill.",
+  "ingredients": [
+    {"name": "chicken thigh", "quantity": 500, "unit": "g", "optional": false},
+    {"name": "ripe plantain", "quantity": 2, "unit": null, "optional": false},
+    {"name": "onion", "quantity": 1, "unit": null, "optional": false},
+    {"name": "scotch bonnet", "quantity": 1, "unit": null, "optional": false},
+    {"name": "garlic", "quantity": 2, "unit": "clove", "optional": false},
+    {"name": "cooking oil", "quantity": 1, "unit": "tbsp", "optional": true},
+    {"name": "salt", "quantity": 0.5, "unit": "tsp", "optional": true}
+  ],
+  "steps": [
+    "Blend the onion, scotch bonnet, garlic, cooking oil and salt to a rough paste.",
+    "Coat the chicken in the paste and leave for 15 minutes while the grill heats to medium-high.",
+    "Grill the chicken for 12 to 15 minutes, turning often, until cooked through and charred at the edges.",
+    "Split the plantain lengthways and grill for 4 to 5 minutes a side until soft and striped.",
+    "Serve the chicken with the plantain."
+  ]
+}

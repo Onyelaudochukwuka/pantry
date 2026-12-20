@@ -1,0 +1,25 @@
+{
+  "title": "Yam pottage",
+  "origin": "corpus/recipes/yam-pottage.json",
+  "license": "original",
+  "servings": 4,
+  "duration_minutes": 45,
+  "cuisine": "Nigerian",
+  "description": "Asaro: yam simmered in pepper sauce until it starts to collapse.",
+  "ingredients": [
+    {"name": "yam", "quantity": 1, "unit": "kg", "optional": false},
+    {"name": "red bell pepper", "quantity": 2, "unit": null, "optional": false},
+    {"name": "scotch bonnet", "quantity": 1, "unit": null, "optional": false},
+    {"name": "onion", "quantity": 1, "unit": null, "optional": false},
+    {"name": "palm oil", "quantity": 4, "unit": "tbsp", "optional": false},
+    {"name": "ground crayfish", "quantity": 2, "unit": "tbsp", "optional": false},
+    {"name": "salt", "quantity": 1, "unit": "tsp", "optional": true},
+    {"name": "water", "quantity": 900, "unit": "ml", "optional": true}
+  ],
+  "steps": [
+    "Peel the yam, cut it into chunks and boil it in the water with the salt for 12 minutes.",
+    "Blend the bell pepper, scotch bonnet and onion, and add to the pot with the palm oil.",
+    "Simmer for 15 minutes until the yam is soft.",
+    "Stir in the ground crayfish, mash a third of the yam and serve thick."
+  ]
+}

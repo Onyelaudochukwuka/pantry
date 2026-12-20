@@ -1,0 +1,23 @@
+{
+  "title": "Dodo with tomato eggs",
+  "origin": "corpus/recipes/dodo-with-tomato-eggs.json",
+  "license": "original",
+  "servings": 2,
+  "duration_minutes": 25,
+  "cuisine": "Nigerian",
+  "description": "Fried ripe plantain with softly scrambled eggs in tomato and onion.",
+  "ingredients": [
+    {"name": "ripe plantain", "quantity": 2, "unit": null, "optional": false},
+    {"name": "egg", "quantity": 4, "unit": null, "optional": false},
+    {"name": "tomato", "quantity": 2, "unit": null, "optional": false},
+    {"name": "onion", "quantity": 1, "unit": null, "optional": false},
+    {"name": "cooking oil", "quantity": 3, "unit": "tbsp", "optional": true},
+    {"name": "salt", "quantity": 0.25, "unit": "tsp", "optional": true}
+  ],
+  "steps": [
+    "Slice the plantain on the diagonal and fry it in most of the cooking oil until deep golden, then drain.",
+    "Soften the chopped onion in the remaining cooking oil for 4 minutes, add the chopped tomato and cook for 5 minutes.",
+    "Beat the egg with the salt, pour it in and stir gently until just set.",
+    "Serve with the plantain."
+  ]
+}

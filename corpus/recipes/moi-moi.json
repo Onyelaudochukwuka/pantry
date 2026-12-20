@@ -1,0 +1,27 @@
+{
+  "title": "Moi moi",
+  "origin": "corpus/recipes/moi-moi.json",
+  "license": "original",
+  "servings": 6,
+  "duration_minutes": 80,
+  "cuisine": "Nigerian",
+  "description": "Steamed bean pudding, smooth and peppery, with egg set inside.",
+  "ingredients": [
+    {"name": "black-eyed bean", "quantity": 300, "unit": "g", "optional": false},
+    {"name": "red bell pepper", "quantity": 2, "unit": null, "optional": false},
+    {"name": "scotch bonnet", "quantity": 1, "unit": null, "optional": false},
+    {"name": "onion", "quantity": 1, "unit": null, "optional": false},
+    {"name": "egg", "quantity": 3, "unit": null, "optional": false},
+    {"name": "ground crayfish", "quantity": 2, "unit": "tbsp", "optional": false},
+    {"name": "cooking oil", "quantity": 4, "unit": "tbsp", "optional": true},
+    {"name": "salt", "quantity": 1, "unit": "tsp", "optional": true},
+    {"name": "water", "quantity": 300, "unit": "ml", "optional": true}
+  ],
+  "steps": [
+    "Soak the black-eyed bean for 30 minutes, then rub off and rinse away the skins.",
+    "Boil the egg for 9 minutes, peel and slice.",
+    "Blend the black-eyed bean, bell pepper, scotch bonnet, onion and water until very smooth.",
+    "Beat in the ground crayfish, cooking oil and salt.",
+    "Pour into greased cups, add the egg slices, cover and steam for 45 minutes until firm."
+  ]
+}
