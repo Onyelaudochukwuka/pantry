@@ -1,0 +1,20 @@
+[
+  {"id": "demo", "kind": "exact", "message": "I have chicken, ripe plantains, sesame seeds and spring onions. I want something protein-heavy and appetising. I don't have honey, potatoes or mushrooms."},
+  {"id": "eggs-scallions", "kind": "exact", "message": "I have eggs, scallions and butter. What can I make?"},
+  {"id": "pasta-mushroom", "kind": "exact", "message": "I have pasta, mushrooms, garlic, double cream, parmesan and butter."},
+  {"id": "tofu-broccoli", "kind": "exact", "message": "I have tofu, broccoli, soy sauce, ginger, garlic and sesame seeds."},
+  {"id": "cold-evening", "kind": "meaning", "message": "Something warm and comforting for a cold evening."},
+  {"id": "party", "kind": "meaning", "message": "I want a Nigerian dish that people like at parties."},
+  {"id": "no-cook", "kind": "meaning", "message": "It is too hot to cook. What can I eat without turning on the stove?"},
+  {"id": "feeling-ill", "kind": "meaning", "message": "I have a cold and want something light and fiery."},
+  {"id": "quick", "kind": "meaning", "message": "I have eggs and onions, and only 15 minutes."},
+  {"id": "no-scotch-bonnet", "kind": "exclusion", "message": "I have yam, red bell peppers, onions, palm oil and crayfish. I don't have scotch bonnet."},
+  {"id": "no-honey-chicken", "kind": "exclusion", "message": "I have chicken, garlic and soy sauce, but no honey. I want something sticky."},
+  {"id": "no-potato-stew", "kind": "exclusion", "message": "I want a chicken and mushroom stew. I have chicken, mushrooms, onions, stock and thyme. I have no potatoes."},
+  {"id": "no-fish", "kind": "exclusion", "message": "I have spinach, red bell peppers, scotch bonnet, onions and palm oil. No smoked fish and no crayfish please."},
+  {"id": "swap-honey", "kind": "substitution", "message": "I want honey oat pancakes. I have oats, eggs, milk, baking powder and butter. I don't have honey. What can I use instead?"},
+  {"id": "swap-sesame", "kind": "substitution", "message": "I have chicken, plantain and spring onions but no sesame seeds. I still want a crunchy crust."},
+  {"id": "swap-cream", "kind": "substitution", "message": "I have pasta, mushrooms, garlic, parmesan and butter. I have no cream. Can I still make a creamy sauce?"},
+  {"id": "sushi", "kind": "no_match", "message": "I have nori, raw salmon and sushi rice. I want sushi."},
+  {"id": "dessert", "kind": "no_match", "message": "I have strawberries, cream and meringue. I want a cold dessert."}
+]
